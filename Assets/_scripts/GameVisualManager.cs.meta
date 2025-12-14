@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 7f85946c4ff5d4141a5232a0349b2f87
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - crossPrefab: {fileID: 7876654221968420277, guid: 1a99b392b29f5e2499a8b2de3f267cd2, type: 3}
+  - circlePrefab: {fileID: 8700859196794591651, guid: 18a57ae92170bbd4d929d91f20fa9621, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
